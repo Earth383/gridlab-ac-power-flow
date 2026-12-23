@@ -1,0 +1,12 @@
+*.exe
+*.dll
+*.o
+*.obj
+*.layout
+*.depend
+*.zip
+bin/
+obj/
+.vscode/
+network.txt
+results.csv
