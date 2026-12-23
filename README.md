@@ -86,3 +86,5 @@ The prototype uses dense arrays for 12 buses and 36 branches, one fixed slack, n
 ## Development
 
 This student project used AI assistance for code generation, documentation and testing. The solver is implemented directly in C. The included license notices apply to raylib and GLFW.
+#   T e e r a m e t  
+ 
